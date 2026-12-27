@@ -1,0 +1,1 @@
+Build a small Python program for the make.fun bounty u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0 that writes one funny one-line excuse for a Monday morning disaster, at most 160 characters, to entry.txt in MAKEFUN_OUTPUT_DIR.
